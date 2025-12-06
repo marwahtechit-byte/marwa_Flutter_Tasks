@@ -61,7 +61,7 @@ class _ProfilePageState extends State<ProfilePage> {
                       mainAxisAlignment: MainAxisAlignment.spaceAround,
                       children: [
                         _buildStatItem('الطلبات', _ordersCount.toString()),
-                        _buildStatItem('المفضلة', _favoritesCount.toString()),
+                        _buildStatItem('كوبونات', _favoritesCount.toString()),
                         _buildStatItem('النقاط', _points.toString()),
                       ],
                     ),
