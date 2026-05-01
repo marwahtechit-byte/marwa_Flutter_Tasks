@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "252421646984",
+    "project_id": "excel-firebase-app",
+    "storage_bucket": "excel-firebase-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252421646984:android:327d38959975b02ad40d3d",
+        "android_client_info": {
+          "package_name": "com.example.excel_firebase_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEfEwYo_jJqJ-3sU05FxRZcjIDoiYo2Yg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
