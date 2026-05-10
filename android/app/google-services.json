@@ -1,0 +1,83 @@
+{
+  "project_info": {
+    "project_number": "354026376146",
+    "firebase_url": "https://studio-6431324853-9c08d-default-rtdb.firebaseio.com",
+    "project_id": "studio-6431324853-9c08d",
+    "storage_bucket": "studio-6431324853-9c08d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:354026376146:android:d9f292e1076e9bdd35d60b",
+        "android_client_info": {
+          "package_name": "com.example.luxestep_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "354026376146-j88pom361epm7u4f9lho02d62bpkohs7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATouN6c3FFpZOXPYPEaa0oyfuKRYSRyRo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "354026376146-j88pom361epm7u4f9lho02d62bpkohs7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "354026376146-bdt2vun55p97dvmu2brnadm607gunmuf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.mystore"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:354026376146:android:e31a33fbf6123ad935d60b",
+        "android_client_info": {
+          "package_name": "com.example.mystore"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "354026376146-j88pom361epm7u4f9lho02d62bpkohs7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATouN6c3FFpZOXPYPEaa0oyfuKRYSRyRo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "354026376146-j88pom361epm7u4f9lho02d62bpkohs7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "354026376146-bdt2vun55p97dvmu2brnadm607gunmuf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.mystore"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
